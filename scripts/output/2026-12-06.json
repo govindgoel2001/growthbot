@@ -1,0 +1,155 @@
+{
+  "generated_at": "2026-12-06T14:17:10.575214+00:00",
+  "items": [
+    {
+      "repo": {
+        "full_name": "wrong-nebula/forma",
+        "url": "https://github.com/wrong-nebula/forma",
+        "stars": 10760,
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
+        "topics": [
+          "3d",
+          "3mf",
+          "ai-agents",
+          "cad",
+          "gltf",
+          "mcp",
+          "rust",
+          "step"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "alesha-pro/llm.asm",
+        "url": "https://github.com/alesha-pro/llm.asm",
+        "stars": 6272,
+        "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+        "topics": [
+          "assembly",
+          "avx2",
+          "bare-metal",
+          "gpu",
+          "llm",
+          "machine-learning",
+          "nasm",
+          "nvidia",
+          "osdev",
+          "qwen",
+          "rtx3090",
+          "sass",
+          "transformer",
+          "x86-64"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "stars": 5763,
+        "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "ai-game-generator",
+          "claude-code",
+          "codex",
+          "deepseek",
+          "deepseek-harness",
+          "dsh",
+          "game-development",
+          "game-engine",
+          "indie-game",
+          "local-first",
+          "mcp",
+          "mini-games",
+          "playable-ads",
+          "threejs",
+          "unity",
+          "unreal-engine",
+          "vibe-coding",
+          "wechat-minigame"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "gary23w/f-ck_data_brokers",
+        "url": "https://github.com/gary23w/f-ck_data_brokers",
+        "stars": 4761,
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "topics": [
+          "ccpa",
+          "cli",
+          "data-brokers",
+          "data-deletion",
+          "gdpr",
+          "lgpd",
+          "mcp",
+          "mcp-server",
+          "opt-out",
+          "personal-data",
+          "pipeda",
+          "privacy",
+          "privacy-tools",
+          "python"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "sol1560/Captae",
+        "url": "https://github.com/sol1560/Captae",
+        "stars": 2070,
+        "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+        "topics": [
+          "browser-extension",
+          "downloader",
+          "mcp",
+          "media-library",
+          "rust",
+          "tauri",
+          "video-downloader",
+          "yt-dlp"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "rinbayconra1977/mit-institute-free-ai-api",
+        "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+        "stars": 1426,
+        "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+        "topics": [
+          "ai-api",
+          "ai-models",
+          "api-gateway",
+          "artificial-intelligence",
+          "chatbot",
+          "claude",
+          "developer-tools",
+          "free-ai",
+          "free-api",
+          "free-llm",
+          "glm",
+          "gpt",
+          "institute",
+          "institute-of-technology",
+          "llm",
+          "llm-api",
+          "massachusetts-institute-of-technology",
+          "mit",
+          "openai-compatible",
+          "opencode"
+        ]
+      },
+      "scripts": {}
+    }
+  ]
+}
