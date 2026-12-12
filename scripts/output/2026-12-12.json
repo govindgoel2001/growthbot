@@ -1,0 +1,159 @@
+{
+  "generated_at": "2026-12-12T20:33:09.588536+00:00",
+  "items": [
+    {
+      "repo": {
+        "full_name": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "stars": 19304,
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "topics": [
+          "3d",
+          "3mf",
+          "ai-agents",
+          "cad",
+          "gltf",
+          "mcp",
+          "rust",
+          "step"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "stars": 6461,
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "browser-games",
+          "edtech",
+          "game-based-learning",
+          "game-development",
+          "game-generation",
+          "llm",
+          "reinforcement-learning",
+          "rl-environment"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "51bodila/all-uncensored-ai",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "stars": 5692,
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "topics": [
+          "abliterated",
+          "cli",
+          "gguf",
+          "llm",
+          "local-ai",
+          "local-llm",
+          "offline-ai",
+          "ollama",
+          "privacy",
+          "python",
+          "self-hosted",
+          "uncensored",
+          "uncensored-ai"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "Misakago/langcore-live2d-studio",
+        "url": "https://github.com/Misakago/langcore-live2d-studio",
+        "stars": 2883,
+        "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+        "topics": [
+          "2d-animation",
+          "agent-skills",
+          "ai-agent",
+          "anime",
+          "arkit",
+          "avatar",
+          "cloudflare-workers",
+          "face-tracking",
+          "gemini",
+          "live2d",
+          "mediapipe",
+          "nano-banana-3",
+          "physics",
+          "react",
+          "typescript",
+          "vtuber",
+          "webgl2",
+          "zero-sdk"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "mrnote-ai/MRNote",
+        "url": "https://github.com/mrnote-ai/MRNote",
+        "stars": 2464,
+        "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on G",
+        "topics": [
+          "ai",
+          "app",
+          "crdt",
+          "docx",
+          "editor",
+          "electron",
+          "knowledge-base",
+          "markdown",
+          "mcp",
+          "miro",
+          "notes",
+          "notion",
+          "notion-alternative",
+          "office-suite",
+          "pptx",
+          "table",
+          "whiteboard",
+          "wiki",
+          "workspace",
+          "xlsx"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "liebridunin1973/meshmuse",
+        "url": "https://github.com/liebridunin1973/meshmuse",
+        "stars": 1436,
+        "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+        "topics": [
+          "3d-modeling",
+          "ai-3d",
+          "ai-assistant",
+          "automation",
+          "blender",
+          "blender-addon",
+          "blender-extension",
+          "creative-tools",
+          "lighting",
+          "llm",
+          "local-llm",
+          "materials",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "procedural-modeling",
+          "scene-generation",
+          "text-to-3d",
+          "windows"
+        ]
+      },
+      "scripts": {}
+    }
+  ]
+}
