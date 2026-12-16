@@ -1,0 +1,153 @@
+{
+  "generated_at": "2026-12-16T00:59:52.103679+00:00",
+  "items": [
+    {
+      "repo": {
+        "full_name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "stars": 7772,
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "browser-games",
+          "edtech",
+          "game-based-learning",
+          "game-development",
+          "game-generation",
+          "llm",
+          "reinforcement-learning",
+          "rl-environment"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "51bodila/all-uncensored-ai",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "stars": 7008,
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "topics": [
+          "abliterated",
+          "cli",
+          "gguf",
+          "llm",
+          "local-ai",
+          "local-llm",
+          "offline-ai",
+          "ollama",
+          "privacy",
+          "python",
+          "self-hosted",
+          "uncensored",
+          "uncensored-ai"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "stars": 6804,
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "topics": [
+          "ai-agent",
+          "claude",
+          "computer-use",
+          "gemini",
+          "llm",
+          "macos",
+          "mcp",
+          "open-source",
+          "openai",
+          "swift",
+          "swiftui",
+          "voice-assistant"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "Misakago/langcore-live2d-studio",
+        "url": "https://github.com/Misakago/langcore-live2d-studio",
+        "stars": 3443,
+        "description": "LangCore Live2D Studio \u00b7 \u8bed\u6838\u9171\u516c\u76ca\u7ad9 \u00b7 \u5f00\u6e90 WebGL2 \u52a8\u753b\u4e0e\u672c\u5730\u9762\u6355\u5de5\u4f5c\u53f0",
+        "topics": [
+          "2d-animation",
+          "agent-skills",
+          "ai-agent",
+          "anime",
+          "arkit",
+          "avatar",
+          "cloudflare-workers",
+          "face-tracking",
+          "gemini",
+          "live2d",
+          "mediapipe",
+          "nano-banana-3",
+          "physics",
+          "react",
+          "typescript",
+          "vtuber",
+          "webgl2",
+          "zero-sdk"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "erkamyaman/sleepytoken",
+        "url": "https://github.com/erkamyaman/sleepytoken",
+        "stars": 1839,
+        "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "automation",
+          "claude-code",
+          "cli",
+          "codex",
+          "coding-agents",
+          "gemini-cli",
+          "grok",
+          "llm",
+          "overnight",
+          "productivity",
+          "rust",
+          "tokens"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "EL4CTEO/rust-blender-mcp",
+        "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+        "stars": 1516,
+        "description": "Blender MCP, in Rust. 20x faster tool calls.",
+        "topics": [
+          "3d",
+          "3d-modeling",
+          "ai-agents",
+          "blender",
+          "blender-addon",
+          "claude",
+          "claude-code",
+          "gamedev",
+          "llm",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "pyo3",
+          "rendering",
+          "rust"
+        ]
+      },
+      "scripts": {}
+    }
+  ]
+}
