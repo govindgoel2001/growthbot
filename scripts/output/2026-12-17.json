@@ -1,0 +1,164 @@
+{
+  "generated_at": "2026-12-17T11:32:36.638255+00:00",
+  "items": [
+    {
+      "repo": {
+        "full_name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "stars": 22707,
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "topics": [
+          "ai-agent",
+          "claude",
+          "computer-use",
+          "desktop-agent",
+          "gemini",
+          "linux",
+          "llm",
+          "macos",
+          "mcp",
+          "open-source",
+          "openai",
+          "screen-agent",
+          "skydive-alternative",
+          "swift",
+          "swiftui",
+          "voice-assistant",
+          "voice-control",
+          "windows"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "stars": 8142,
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "browser-games",
+          "edtech",
+          "game-based-learning",
+          "game-development",
+          "game-generation",
+          "llm",
+          "reinforcement-learning",
+          "rl-environment"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "51bodila/all-uncensored-ai",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "stars": 7229,
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "topics": [
+          "abliterated",
+          "cli",
+          "gguf",
+          "llm",
+          "local-ai",
+          "local-llm",
+          "offline-ai",
+          "ollama",
+          "privacy",
+          "python",
+          "self-hosted",
+          "uncensored",
+          "uncensored-ai"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "saadkamal/opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "stars": 4064,
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+        "topics": [
+          "ai-agent",
+          "chatgpt",
+          "codex",
+          "computer-use",
+          "desktop-agent",
+          "desktop-automation",
+          "electron",
+          "gemini-live",
+          "hyprland",
+          "linux",
+          "macos",
+          "ollama",
+          "omarchy",
+          "openai-skydive",
+          "openrouter",
+          "skydive",
+          "skydive-alternative",
+          "voice-assistant",
+          "voice-control",
+          "windows"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "Misakago/langcore-live2d-studio",
+        "url": "https://github.com/Misakago/langcore-live2d-studio",
+        "stars": 3582,
+        "description": "LangCore Live2D Studio \u00b7 \u8bed\u6838\u9171\u516c\u76ca\u7ad9 \u00b7 \u5f00\u6e90 WebGL2 \u52a8\u753b\u4e0e\u672c\u5730\u9762\u6355\u5de5\u4f5c\u53f0",
+        "topics": [
+          "2d-animation",
+          "agent-skills",
+          "ai-agent",
+          "anime",
+          "arkit",
+          "avatar",
+          "cloudflare-workers",
+          "face-tracking",
+          "gemini",
+          "live2d",
+          "mediapipe",
+          "nano-banana-3",
+          "physics",
+          "react",
+          "typescript",
+          "vtuber",
+          "webgl2",
+          "zero-sdk"
+        ]
+      },
+      "scripts": {}
+    },
+    {
+      "repo": {
+        "full_name": "erkamyaman/sleepytoken",
+        "url": "https://github.com/erkamyaman/sleepytoken",
+        "stars": 2076,
+        "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "automation",
+          "claude-code",
+          "cli",
+          "codex",
+          "coding-agents",
+          "gemini-cli",
+          "grok",
+          "llm",
+          "overnight",
+          "productivity",
+          "rust",
+          "tokens"
+        ]
+      },
+      "scripts": {}
+    }
+  ]
+}
